@@ -1,0 +1,11 @@
+# Dossiers de version créés par le script
+.version/
+
+# Fichiers temporaires
+*.tmp
+*~
+
+# Fichiers de sauvegarde
+*.bak
+*.swp
+
